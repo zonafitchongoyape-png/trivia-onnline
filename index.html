@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Trivia Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Trivia Challenge</h1>
+        
+        <div id="game-start" class="start-screen">
+            <p style="font-size: 1.2em; margin-bottom: 30px; color: #666;">
+                ¡Pon a prueba tus conocimientos! Responde las preguntas y demuestra lo que sabes.
+            </p>
+            <button class="btn" onclick="startGame()">🚀 Comenzar Juego</button>
+        </div>
+
+        <div id="game-area" class="hidden">
+            <div class="score">
+                <span>Pregunta <span id="question-number">1</span> de <span id="total-questions">10</span></span>
+                <span style="float: right;">Puntos: <span id="score">0</span></span>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar" id="progress-bar" style="width: 10%"></div>
+            </div>
+
+            <div class="question">
+                <h2 id="question-text">Cargando pregunta...</h2>
+                <div class="options" id="options-container"></div>
+                <button class="btn" id="next-btn" onclick="nextQuestion()" style="display: none;">
+                    Siguiente Pregunta ➡️
+                </button>
+            </div>
+        </div>
+
+        <div id="results" class="hidden">
+            <div class="results">
+                <h3>🎉 ¡Juego Terminado!</h3>
+                <p style="font-size: 1.5em; margin: 20px 0;">
+                    Tu puntuación final: <span id="final-score">0</span>/<span id="final-total">0</span>
+                </p>
+                <p id="result-message" style="font-size: 1.2em; margin: 20px 0;"></p>
+                <button class="btn" onclick="restartGame()">🔄 Jugar de Nuevo</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
